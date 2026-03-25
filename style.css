@@ -1,0 +1,184 @@
+:root {
+  /* === BACKGROUND COLORS === */
+  --bg-primary: #0b0f1a; /* Main background (entire page) */
+  --bg-secondary: #111827; /* Cards, sections */
+  --bg-tertiary: #1f2937; /* Hover states, inner panels */
+
+  /* === ACCENT (SYSTEM BLUE / GLOW) === */
+  --accent-primary: #3b82f6; /* Buttons, highlights */
+  --accent-secondary: #60a5fa; /* Hover on buttons, links */
+  --accent-glow: rgba(59, 130, 246, 0.6); /* Glow effect */
+
+  /* === TEXT COLORS === */
+  --text-primary: #e5e7eb; /* Main text */
+  --text-secondary: #9ca3af; /* Subtext, descriptions */
+  --text-muted: #6b7280; /* Less important text */
+
+  /* === STATUS COLORS (SYSTEM FEEL) === */
+  --success: #22c55e; /* Level up / success */
+  --warning: #f59e0b; /* Alerts */
+  --danger: #ef4444; /* Errors */
+
+  /* === BORDER & DIVIDER === */
+  --border-primary: #1f2937; /* Card borders */
+  --border-accent: #3b82f6; /* Active/selected borders */
+
+  /* === SHADOW / GLOW === */
+  --shadow-soft: 0 4px 20px rgba(0, 0, 0, 0.5);
+  --shadow-glow: 0 0 15px var(--accent-glow);
+
+  --font-primary: "Orbitron", sans-serif;
+}
+body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-primary);
+}
+.container {
+  padding: 30px 20px;
+}
+.container .navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+.navbar {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  z-index: 10000;
+  padding: 0 10px;
+  background: var(--bg-secondary);
+}
+.navbar input {
+  display: none;
+}
+.navbar label i {
+  cursor: pointer;
+  font-size: 20px;
+  color: var(--text-primary);
+}
+.navbar label {
+  display: none;
+}
+.navbar #sidebar-active:checked ~ nav {
+  right: 0%;
+}
+.navbar #sidebar-active:checked ~ #overlay {
+  position: absolute;
+  height: 100vh;
+  width: 100vw;
+  top: 0;
+  bottom: 0;
+  z-index: 10;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.container .logo-container h2 {
+  font-size: 18px;
+  color: var(--accent-primary);
+   font-family: 'Patrick Hand', cursive;
+
+}
+.container .logo-container h2 span{
+    color: var(--text-primary);
+}
+
+nav ul {
+  display: flex;
+  align-items: center;
+  list-style-type: none;
+}
+nav ul li {
+  margin-right: 25px;
+}
+nav ul li a {
+  text-decoration: none;
+  color: var(--text-primary);
+  padding: 5px;
+  transition: all 0.2s;
+}
+nav ul li a:hover {
+  border-bottom: 1px solid var(--accent-secondary);
+}
+/* Styling the hero section */
+.hero-section {
+  padding: 30px 20px;
+  height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+}
+.col-1 {
+  flex-basis: 90%;
+  padding: 10px;
+  min-width: 300px;
+}
+
+.col-1 img {
+  max-width: 80%;
+  padding: 50px 0;
+  margin: 0 auto;
+}
+
+
+/* media queries */
+
+/* Media query */
+@media (max-width: 768px) {
+  .row {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    flex-direction: column;
+  }
+  .col-1 {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+  }
+  /* style the nav bar */
+  nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    padding: 10px;
+    width: 50%;
+    height: 50vh;
+    top: 0;
+    right: -100%;
+    z-index: 10;
+    background: var(--bg-secondary);
+    transition: all 0.3s ease-in-out;
+    border-bottom-left-radius: 20px;
+  }
+  nav label {
+    position: absolute;
+    padding: 10px;
+    right: 20px;
+    top: 20px;
+  }
+  nav ul {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+  .navbar label {
+    display: block;
+  }
+  .col-1 h1{
+    text-align: center;
+}
+}
