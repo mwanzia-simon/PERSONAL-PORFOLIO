@@ -134,7 +134,7 @@ nav ul li a:hover {
 
 .col-1 .image-container {
   height: 30%;
-  width: 60%;
+  width: 100%;
   margin: 0 auto;
   animation: float 3s ease-in-out infinite;
 }
