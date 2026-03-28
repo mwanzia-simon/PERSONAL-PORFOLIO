@@ -33,6 +33,7 @@ body {
   background: var(--bg-primary);
   color: var(--text-primary);
   font-family: var(--font-primary);
+  scroll-behavior: smooth;
 }
 .container {
   padding: 30px 20px;
@@ -160,24 +161,24 @@ nav ul li a:hover {
   }
 }
 /* Styling the about me section */
-.aboutme {
+#aboutme {
   padding: 10px;
   background-color: var(--bg-secondary);
 }
 
-.aboutme h3,
-.skills-section h3,
-.projects-section h3 {
+#aboutme h3,
+#skills-section h3,
+#projects-section h3 {
   text-transform: uppercase;
 }
-.aboutme p {
+#aboutme p {
   line-height: 22px;
   font-weight: 400;
   color: var(--text-secondary);
 }
 
 /* skills section */
-.skills-section {
+#skills-section {
   padding: 10px;
 }
 .skills-container {
@@ -416,7 +417,7 @@ nav ul li a:hover {
 }
 
 /* Contact me section */
-.contactme {
+#contactme {
   padding: 10px;
   margin: 40px 0;
 }
